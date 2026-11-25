@@ -105,4 +105,9 @@
 | `07`–`09` | Cortex и проверка ИИ |
 | `10`–`12` | Коммуникация, бизнес-проблема, аналитическая записка |
 
+**Победа в номинации 🏅 Лучшее понимание бизнеса**
+<img width="1280" height="960" alt="photo_2026-11-24_17-35-23" src="https://github.com/user-attachments/assets/81738330-d0bf-4d2e-9c3c-69090bca45f3" />
+
+
+
 **[Ссылка на zip](https://drive.google.com/file/d/1H3VsQMHIwy2V5rYawnDeleUQn8Aq5Wvt/view?usp=sharing)**
