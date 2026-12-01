@@ -46,6 +46,10 @@
 - **Казначейство:(Михаил Орлов)** потолок CoF, буфер (НС + МБК до 2 млрд), покрытие по дням до погашения, стресс «один крупный клиент −1 млрд».
 
 ---
+--> **[Интерактивный дашборд](https://expert.visiology.su/v3/visiology-designer/dashboard-viewer-presentation/public?workspaceId=29af6c6c-d430-47fc-b5a1-26a660a4a6ad&dashboardGuid=c252b14bb27d4f518f9b4ac8ba35e30a&showNav=true)**<br><br>
+
+
+---
 
 ## Скрины дашборда
 <img width="1725" height="973" alt="02_Л1_Эффективность кампании удержания" src="https://github.com/user-attachments/assets/164b5446-540d-46e3-9f08-08b2abc8b9c8" />
