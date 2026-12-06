@@ -53,17 +53,17 @@
 
 ## Скрины дашборда
 <img width="1725" height="973" alt="02_Л1_Эффективность кампании удержания" src="https://github.com/user-attachments/assets/164b5446-540d-46e3-9f08-08b2abc8b9c8" />
-<br><br>
+<br><br><br>
 <img width="1343" height="755" alt="02_Л2_Эффективность кампании удержания (в окне 30 дней)" src="https://github.com/user-attachments/assets/f211f8af-3f8c-4dc9-8a10-5948bc381fae" />
-<br><br>
+<br><br><br>
 <img width="1725" height="971" alt="02_Л3_Анализ рынка и стоимость фондирования" src="https://github.com/user-attachments/assets/f5fe1f5b-a4c4-4b66-9991-e081f8733679" />
-<br><br>
+<br><br><br>
 <img width="1340" height="755" alt="02_Л4_Сценарий «стоимость vs объём" src="https://github.com/user-attachments/assets/811191b0-eb09-431a-9c88-88bf849c8d9c" />
-<br><br>
+<br><br><br>
 <img width="1722" height="974" alt="02_Л5_Устойчивость, ликвидность и стоимость пассивов" src="https://github.com/user-attachments/assets/2cfaa65e-073e-4f3a-be26-eaf338b10d59" />
-<br><br>
+<br><br><br>
 <img width="1723" height="968" alt="02_Л6_Буфер ликвидности" src="https://github.com/user-attachments/assets/3028402d-23e2-4be4-85ca-0d9c055ab71d" />
-<br><br>
+<br><br><br>
 <img width="1360" height="769" alt="400" src="https://github.com/user-attachments/assets/8cec2450-4872-47e4-8055-aecedec1180e" />
 
 ---
