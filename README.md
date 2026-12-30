@@ -48,6 +48,8 @@
 ---
 --> **[Интерактивный дашборд](https://expert.visiology.su/v3/visiology-designer/dashboard-viewer-presentation/public?workspaceId=29af6c6c-d430-47fc-b5a1-26a660a4a6ad&dashboardGuid=c252b14bb27d4f518f9b4ac8ba35e30a&showNav=true)**<br><br>
 
+--> **[Видео презентация](https://rutube.ru/video/private/d854573a7853c4d551ad0dc451f2f397/?p=gQ_p0H8S5I6DNqJuw-UwZA)**<br><br>
+
 
 ---
 
